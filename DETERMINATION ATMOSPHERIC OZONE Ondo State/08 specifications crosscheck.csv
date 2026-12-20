@@ -1,7 +1,7 @@
-﻿Parameter,Manuscript Value,Manual Evidence (v1.4),Required Action
-O3 detection range,0–1.0 ppm,"0–10 ppm (ZE25-O3 Manual v1.4, Table 1)",CORRECT to 0–10 ppm
-O3 accuracy,±10% or ±0.01 ppm,NOT stated in ZE25-O3 Module Manual (Table 1 only lists Range/Resolution),REMOVE or cite underlying electrochemical cell datasheet
-O3 operating temp,-10 to 50 °C,"-10 to 55 °C (ZE25-O3 Manual v1.4, Table 1)",CORRECT to -10 to 55 °C
-O3 humidity,15–90% RH,"15–90% RH (No condensation) (ZE25-O3 Manual v1.4, Table 1)",ADD '(no condensation)' qualifier
-Temtop native O3 capability,Implied as standard feature,NOT listed in LKC-1000S+ Specifications or Appendix (PM2.5/PM10/HCHO/TVOC/AQI only),STATE explicitly as custom modification with external ZE25-O3 integration
-Data interface / Protocol,Not specified,"UART 3V logic, 9600 baud, Active Upload mode (ZE25-O3 Manual v1.4, Tables 3 & 5)",ADD UART protocol details to Section 2.3
+﻿Parameter,Manuscript Value,Manual Specification
+O₃ detection range,0–1.0 ppm,0–10 ppm
+O₃ accuracy,±10% or ±0.01 ppm,Not specified
+O₃ operating temperature,−10 to 50 °C,−10 to 55 °C
+O₃ operating humidity,15–90% RH,15–90% RH (non-condensing)
+Temtop native O₃ capability,Implied,Not listed
+Data interface/protocol,Not specified,"UART, 3 V logic, 9600 baud, active upload"
