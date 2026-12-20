@@ -1,0 +1,7 @@
+﻿Parameter,Manuscript Value,Manual Specification
+O₃ detection range,0–1.0 ppm,0–10 ppm
+O₃ accuracy,±10% or ±0.01 ppm,Not specified
+O₃ operating temperature,−10 to 50 °C,−10 to 55 °C
+O₃ operating humidity,15–90% RH,15–90% RH (non-condensing)
+Temtop native O₃ capability,Implied,Not listed
+Data interface/protocol,Not specified,"UART, 3 V logic, 9600 baud, active upload"
